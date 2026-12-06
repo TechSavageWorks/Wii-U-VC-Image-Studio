@@ -48,6 +48,11 @@ the API alone does not reliably emit a push. Updating that release ref is a
 publication action and requires approved release scope. Documentation-only main
 pushes skip binary builds and publication.
 
+The `windows` CI job runs on GitHub-hosted `windows-latest`, not the owner's
+self-hosted runners: windows_native_smoke.py opens a real WebView2 window, which
+needs a desktop, and those runners are non-admin service accounts with no desktop
+where actions/setup-python cannot install Python.
+
 ## Organization move
 
 The repository is moving to the TechSavageWorks organization (same name).

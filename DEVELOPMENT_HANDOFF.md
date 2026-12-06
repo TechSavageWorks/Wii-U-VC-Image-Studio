@@ -95,3 +95,8 @@ README uses the shared showcase layout (Dec 6 2026): docs/images/logo.png (a
 feature tiles, a 2x2 Screenshots table (others in a "More screenshots" block),
 the release asset table and details blocks. scripts/check_docs.py now expects a
 Screenshots section after Features. No invented license. Docs-only, no version bump.
+
+CI (2026-12-06): the `windows` job moved off the shared runner picker to
+`windows-latest`. On the self-hosted runners actions/setup-python failed
+(non-admin service account, BUILDVM01-3) and the native WebView2 smoke needs a
+desktop those runners lack. No app code or version changed.
