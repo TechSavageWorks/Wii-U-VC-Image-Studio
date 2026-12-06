@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def check():
     text = (ROOT / "README.md").read_text(encoding="utf-8")
     headings = re.findall(r"^## (.+)$", text, re.M)
-    assert headings == ["Features", "Download", "Requirements", "Getting started", "How to use", "Updates and settings", "Troubleshooting", "Development"], headings
+    assert headings == ["Features", "Screenshots", "Download", "Requirements", "Getting started", "How to use", "Updates and settings", "Troubleshooting", "Development"], headings
     assert text.count("<h1 ") == 1 and not re.search(r"^# ", text, re.M)
     anchors = {re.sub(r"[^a-z0-9 -]", "", h.lower()).replace(" ", "-") for h in headings}
     destinations = re.findall(r"\]\(([^)]+)\)|(?:href|src)=\"([^\"]+)\"", text)
