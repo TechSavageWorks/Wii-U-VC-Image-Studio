@@ -90,9 +90,8 @@ v5.05 requires manual migration and explicit shortcut repointing. Restart closes
 the unsaved ROM list; settings and exports persist. Failed staging is retained.
 One rollback copy per installation path; do not clean user configuration or ROMs.
 
-README follows the requested centered authentic icon/H1/navigation and user-first
-section order. No screenshots, unverified badges or invented license. The release
-index is always linked; main's verified primary download is the stable latest
-release shortcut. Historical source snapshots may
-use the releases index alone. GitHub's pixel-rendered page was not inspected;
-local Markdown rendering and repository paths were inspected.
+README uses the shared showcase layout (Dec 6 2026): docs/images/logo.png (a
+256 px copy of assets/vc_title_extractor.png), bold tagline, verified badges,
+feature tiles, a 2x2 Screenshots table (others in a "More screenshots" block),
+the release asset table and details blocks. scripts/check_docs.py now expects a
+Screenshots section after Features. No invented license. Docs-only, no version bump.
