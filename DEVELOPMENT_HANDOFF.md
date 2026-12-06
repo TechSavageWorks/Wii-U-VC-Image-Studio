@@ -96,3 +96,8 @@ index is always linked; main's verified primary download is the stable latest
 release shortcut. Historical source snapshots may
 use the releases index alone. GitHub's pixel-rendered page was not inspected;
 local Markdown rendering and repository paths were inspected.
+
+CI (2026-12-06): the `windows` job moved off the shared runner picker to
+`windows-latest`. On the self-hosted runners actions/setup-python failed
+(non-admin service account, BUILDVM01-3) and the native WebView2 smoke needs a
+desktop those runners lack. No app code or version changed.
