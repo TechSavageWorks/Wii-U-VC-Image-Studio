@@ -13,13 +13,6 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  route:
-    # Shared routing: idle SERVER2025 runners first, GitHub-hosted otherwise.
-    uses: TechSavageWorks/.github/.github/workflows/pick-runners.yml@main
-    with:
-      jobs: windows
-      use-server: ${{ vars.USE_SERVER2025 }}
-    secrets: inherit
   tests:
     # Pinned: Playwright's Chromium does not support the Ubuntu 26.04 image ubuntu-latest now uses.
     runs-on: ubuntu-24.04
@@ -43,8 +36,11 @@ jobs:
           python scripts/check_root.py
           python -m pytest -q
   windows:
-    needs: route
-    runs-on: ${{ fromJSON(needs.route.outputs.runners).windows }}
+    # GitHub-hosted on purpose: windows_native_smoke.py opens a real WebView2
+    # window, which needs an interactive desktop, and the self-hosted runners
+    # are non-admin service accounts with no desktop where actions/setup-python
+    # cannot install Python either.
+    runs-on: windows-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
