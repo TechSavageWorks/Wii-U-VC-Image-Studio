@@ -57,38 +57,85 @@ No ROMs, emulator cores, downloaded community artwork or MyInstants audio are bu
 
 Screens show fictional placeholder games, generated title screens and a generated chime.
 
-<table>
-  <tr>
-    <td width="50%" align="center"><b>Imported title screen and the Icon, TV and Gamepad images built from it</b><br><img src="docs/images/generated-outputs.png" alt="Imported title screen and the Icon, TV and Gamepad images built from it"></td>
-    <td width="50%" align="center"><b>Adjust Crop & Zoom with live previews</b><br><img src="docs/images/crop-and-zoom.png" alt="Adjust Crop & Zoom with live previews"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Review captured or imported frames and pick the one to export</b><br><img src="docs/images/review-captures.png" alt="Review captured or imported frames and pick the one to export"></td>
-    <td align="center"><b>Settings: export folder, emulators, artwork sources and activity logging</b><br><img src="docs/images/settings.png" alt="Settings: export folder, emulators, artwork sources and activity logging"></td>
-  </tr>
-</table>
+<details>
+<summary>Imported title screen and the Icon, TV and Gamepad images built from it</summary>
+
+<img src="docs/images/generated-outputs.png" alt="Imported title screen and the Icon, TV and Gamepad images built from it">
+
+</details>
+
+<details>
+<summary>Adjust Crop &amp; Zoom with live previews</summary>
+
+<img src="docs/images/crop-and-zoom.png" alt="Adjust Crop &amp; Zoom with live previews">
+
+</details>
+
+<details>
+<summary>Review captured or imported frames and pick the one to export</summary>
+
+<img src="docs/images/review-captures.png" alt="Review captured or imported frames and pick the one to export">
+
+</details>
+
+<details>
+<summary>Settings: export folder, emulators, artwork sources and activity logging</summary>
+
+<img src="docs/images/settings.png" alt="Settings: export folder, emulators, artwork sources and activity logging">
+
+</details>
 
 <details>
 <summary><b>More screenshots</b></summary>
 
-<table>
-  <tr>
-    <td width="50%" align="center"><b>Edit Game Details: name, year, players, product code, region, publisher and developer</b><br><img src="docs/images/edit-details.png" alt="Edit Game Details: name, year, players, product code, region, publisher and developer"></td>
-    <td width="50%" align="center"><b>Capture tab: warm-up, scan duration, sampling and candidate settings</b><br><img src="docs/images/capture-tab.png" alt="Capture tab: warm-up, scan duration, sampling and candidate settings"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Template Placement: the artwork rectangle on the 1280 x 720 TV template</b><br><img src="docs/images/template-placement.png" alt="Template Placement: the artwork rectangle on the 1280 x 720 TV template"></td>
-    <td align="center"><b>A preview enlarged into its own window</b><br><img src="docs/images/enlarged-preview.png" alt="A preview enlarged into its own window"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>The whole preview panel detached, here showing a Dark Frame icon</b><br><img src="docs/images/detached-preview-panel.png" alt="The whole preview panel detached, here showing a Dark Frame icon"></td>
-    <td align="center"><b>A WAV imported as a stored per-game boot sound</b><br><img src="docs/images/boot-sound.png" alt="A WAV imported as a stored per-game boot sound"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Documentation Center</b><br><img src="docs/images/help.png" alt="Documentation Center"></td>
-    <td></td>
-  </tr>
-</table>
+<details>
+<summary>Edit Game Details: name, year, players, product code, region, publisher and developer</summary>
+
+<img src="docs/images/edit-details.png" alt="Edit Game Details: name, year, players, product code, region, publisher and developer">
+
+</details>
+
+<details>
+<summary>Capture tab: warm-up, scan duration, sampling and candidate settings</summary>
+
+<img src="docs/images/capture-tab.png" alt="Capture tab: warm-up, scan duration, sampling and candidate settings">
+
+</details>
+
+<details>
+<summary>Template Placement: the artwork rectangle on the 1280 x 720 TV template</summary>
+
+<img src="docs/images/template-placement.png" alt="Template Placement: the artwork rectangle on the 1280 x 720 TV template">
+
+</details>
+
+<details>
+<summary>A preview enlarged into its own window</summary>
+
+<img src="docs/images/enlarged-preview.png" alt="A preview enlarged into its own window">
+
+</details>
+
+<details>
+<summary>The whole preview panel detached, here showing a Dark Frame icon</summary>
+
+<img src="docs/images/detached-preview-panel.png" alt="The whole preview panel detached, here showing a Dark Frame icon">
+
+</details>
+
+<details>
+<summary>A WAV imported as a stored per-game boot sound</summary>
+
+<img src="docs/images/boot-sound.png" alt="A WAV imported as a stored per-game boot sound">
+
+</details>
+
+<details>
+<summary>Documentation Center</summary>
+
+<img src="docs/images/help.png" alt="Documentation Center">
+
+</details>
 </details>
 
 ## Download
